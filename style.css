@@ -1,0 +1,286 @@
+/* 
+body {
+    color: #40514e;
+    margin: 0;
+    text-align: center;
+    font-family: "Merriweather", serif;
+}
+
+.top-container {
+    background-color: #e4f9f5;
+    position: relative;
+    padding-top: 100px;
+}
+
+h1 {
+    color: #66bfbf;
+    font-size: 5.625rem;
+    margin: 50px auto 0 auto;
+    font-family: "Sacramento", cursive;
+}
+
+h2 {
+  color: #66bfbf;
+  font-family: "Montserrat", sans-serif;
+  font-size: 2.5rem;
+  font-weight: normal;
+  padding-bottom: 10px;
+}
+
+h3 {
+    color: #11999e;
+    font-family: "Montserrat", sans-serif;
+}
+
+.pro {
+    text-decoration: underline;
+}
+
+.top-cloud {
+  position: absolute;
+  right: 300px;
+  top: 40px;
+
+}
+.buttom-cloud {
+    position: absolute;
+    left: 250px;
+    bottom: 300px;
+}
+
+.profile-pic{
+  border-radius: 50%;
+}
+
+.profile{
+    margin-top: 100px;
+}
+.intro {
+    width: 30%;
+    margin: auto;
+}
+
+hr {
+    border: dotted #eaf6f6 6px;
+    border-bottom: none;
+    width: 4%;
+    margin: 100px auto;
+}
+.contact-message {
+    width: 40%;
+    margin: 40px auto 60px;
+}
+p {
+    line-height: 2;
+}
+.btn{
+      background: #11cdd4;
+      background-image: -webkit-linear-gradient(top, #11cdd4, #11999e);
+      border-radius: 8px;
+      font-family: "Montserrat", sans-serif;
+     color: #ffffff;
+      font-size: 20px;
+     padding: 10px 20px 10px 20px;
+     text-decoration: none;
+}
+
+.middle-container {
+    margin: 100px 0 100px 0;
+}
+
+.contact-me{
+  margin-bottom: 100px;
+}
+
+.bottom-container {
+    background-color: #66bfbf;
+    padding: 50px 0 20px;
+}
+a{
+    color: #11999e;
+    text-decoration: none;
+    font-family: "Montserrat", sans-serif;
+    margin: 10px 20px;
+}
+.copyright {
+    color: #eaf6f6;
+    font-size: 0.75rem;
+    padding: 20px 0;
+}
+ */
+
+
+
+ /* Resonsive part */
+
+
+body {
+  color: #40514e;
+  margin: 0;
+  text-align: center;
+  font-family: "Merriweather", serif;
+}
+
+/* -------- TOP CONTAINER -------- */
+.top-container {
+  background-color: #e4f9f5;
+  position: relative;
+  padding-top: 5rem;
+  overflow: hidden;
+}
+
+/* Headings */
+h1 {
+  color: #66bfbf;
+  font-size: clamp(2.5rem, 6vw, 5.625rem); /* scales */
+  margin: 2rem auto 0 auto;
+  font-family: "Sacramento", cursive;
+}
+
+h2 {
+  color: #66bfbf;
+  font-family: "Montserrat", sans-serif;
+  font-size: clamp(1.5rem, 4vw, 2.5rem);
+  font-weight: normal;
+  padding-bottom: 0.5rem;
+}
+
+h3 {
+  color: #11999e;
+  font-family: "Montserrat", sans-serif;
+}
+
+.pro {
+  text-decoration: underline;
+}
+
+/* Clouds */
+.top-cloud {
+  position: absolute;
+  right: 10%;
+  top: 5%;
+  width: 20vw;
+  max-width: 150px;
+}
+
+
+.buttom-cloud {
+  position: absolute;
+  left: 10%;
+  bottom: 40%;
+  max-width: 150px;
+  width: 20vw;
+}
+
+/* Mountain */
+.mountain {
+  width: 100%;
+  height: auto;
+  max-width: 800px;
+}
+
+/* Profile */
+.profile-pic {
+  border-radius: 50%;
+  max-width: 200px;
+  width: 40vw;
+  height: auto;
+}
+
+.profile {
+  margin-top: 4rem;
+}
+
+.intro {
+  width: min(90%, 600px);
+  margin: auto;
+}
+
+/* Divider */
+hr {
+  border: dotted #eaf6f6 6px;
+  border-bottom: none;
+  width: 10%;
+  margin: 3rem auto;
+}
+
+/* Contact */
+.contact-message {
+  width: min(90%, 500px);
+  margin: 2rem auto;
+}
+
+p {
+  line-height: 1.8;
+}
+
+.btn {
+  background: linear-gradient(to bottom, #11cdd4, #11999e);
+  border-radius: 8px;
+  font-family: "Montserrat", sans-serif;
+  color: #ffffff;
+  font-size: 1rem;
+  padding: 0.6rem 1.2rem;
+  text-decoration: none;
+  display: inline-block;
+}
+
+/* Middle Section */
+.middle-container {
+  margin: 4rem 0;
+}
+
+/* Contact Me */
+.contact-me {
+  margin-bottom: 4rem;
+}
+
+/* Footer */
+.bottom-container {
+  background-color: #66bfbf;
+  padding: 2rem 0 1rem;
+}
+
+a {
+  color: #11999e;
+  text-decoration: none;
+  font-family: "Montserrat", sans-serif;
+  margin: 0.5rem 1rem;
+}
+
+.copyright {
+  color: #eaf6f6;
+  font-size: 0.75rem;
+  padding: 1rem 0;
+}
+
+/* -------- RESPONSIVE -------- */
+@media (max-width: 768px) {
+  h1 {
+    margin: 1.5rem auto 0;
+  }
+
+  hr {
+    width: 20%;
+  }
+
+  .top-cloud,
+  .bottom-cloud {
+    width: 25vw;
+  }
+}
+
+@media (max-width: 480px) {
+  .intro,
+  .contact-message {
+    width: 90%;
+  }
+
+  .profile {
+    margin-top: 3rem;
+  }
+
+  hr {
+    width: 30%;
+  }
+}
